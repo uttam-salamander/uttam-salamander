@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <a href="https://www.uttam.tech"><img src="https://img.shields.io/badge/Portfolio-uttam.tech-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://uttamk.com"><img src="https://img.shields.io/badge/Portfolio-uttamk.com-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/uttam01122"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:uttamkumar8976@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Dallas%2C%20TX-333333?style=for-the-badge&logo=googlemaps&logoColor=white"/>
